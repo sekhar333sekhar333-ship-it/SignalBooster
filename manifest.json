@@ -1,10 +1,13 @@
 
 {
+  "id": "./",
   "name": "Signal Booster",
   "short_name": "Signal",
-  "description": "Simple mobile network information and signal monitoring app",
+  "description": "Mobile network information and signal monitoring app.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#101827",
   "theme_color": "#101827",
   "icons": []
