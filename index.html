@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal Booster</title>
+<style>
+body {
+  background:#101827;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:25px;
+}
+.card {
+  background:#1e293b;
+  padding:25px;
+  border-radius:18px;
+  margin-top:25px;
+}
+button {
+  background:#16a34a;
+  color:white;
+  padding:15px 25px;
+  border:0;
+  border-radius:10px;
+  font-size:17px;
+}
+h1 {color:#38bdf8;}
+.value {font-size:35px;color:#4ade80;}
+</style>
+</head>
+<body>
+<h1>📶 Signal Booster</h1>
+<div class="card">
+<h2>Network Signal Information</h2>
+<p>Signal Strength</p>
+<div class="value" id="signal">Checking...</div>
+<p id="status">Checking device support...</p>
+<button onclick="checkSignal()">Refresh Signal</button>
+</div>
+<div class="card">
+<h3>Network Information</h3>
+<p id="network">Browser information unavailable</p>
+</div>
+<script>
+function checkSignal() {
+  document.getElementById("signal").innerText="Not available";
+  document.getElementById("status").innerText=
+  "Your phone controls actual mobile signal strength. This app cannot increase it.";
+  document.getElementById("network").innerText=
+  navigator.connection ?
+  "Connection: "+navigator.connection.effectiveType :
+  "Network details not supported by browser";
+}
+checkSignal();
+</script>
+</body>
+</html>
